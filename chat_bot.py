@@ -3,7 +3,7 @@ import re
 import datetime
 import math
 
-API_KEY = "AIzaSyCXrPlENpg6s0pQ_KCXVycpdU9mTsd-a3A"
+API_KEY = "your_api_key"
 genai.configure(api_key=API_KEY)
 
 model = genai.GenerativeModel("gemini-2.0-flash")
